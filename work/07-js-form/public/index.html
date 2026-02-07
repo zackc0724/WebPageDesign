@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>JS-Validated Registration Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="site">
+  <header class="site-header">
+    <h1 class="site-title">Sign Up</h1>
+  </header>
+
+  <main class="site-main flow">
+    <form id="registration-form" action="/register" method="POST" novalidate class="form">
+      <div class="field-group" data-field="name">
+        <label for="name">Name *</label>
+        <input id="name" name="name" type="text" />
+        <p class="field-error" id="name-error" aria-live="polite"></p>
+      </div>
+
+      <div class="field-group" data-field="email">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="text" />
+        <p class="field-error" id="email-error" aria-live="polite"></p>
+      </div>
+
+      <div class="field-group" data-field="confirm-email">
+        <label for="confirm-email">Confirm Email *</label>
+        <input id="confirm-email" name="confirm-email" type="text" />
+        <p class="field-error" id="confirm-email-error" aria-live="polite"></p>
+      </div>
+
+      <div class="field-group" data-field="wants-spam">
+        <input id="wants-spam" name="wants-spam" type="checkbox" value="yes" />
+        <label for="wants-spam">Send me updates</label>
+      </div>
+
+      <div class="field-group" data-field="tier">
+        <label for="tier">Plan Tier</label>
+        <select id="tier" name="tier">
+          <option value="free">Free</option>
+          <option value="pro">Pro</option>
+          <option value="enterprise">Enterprise</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">© Zihao Chen</footer>
+  <script src="./app.js"></script>
+</body>
+</html>

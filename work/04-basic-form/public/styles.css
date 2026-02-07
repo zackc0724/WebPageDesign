@@ -1,0 +1,118 @@
+:root {
+  --max-width: 60rem;
+  --gap: 1rem;
+  --radius: 1rem;
+  --line: 1.5;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { line-height: var(--line); }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #111;
+  background: #f6f7f9;
+}
+
+.container {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+
+.site-header {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+.site-title {
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.card {
+  background: white;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+  border: 1px solid #e5e7eb;
+  border-radius: var(--radius);
+  box-shadow: 0 1px 2px rgba(0,0,0,.04);
+}
+
+.section-title { margin-top: 0; margin-bottom: .25rem; }
+
+.required { color: #b91c1c; font-weight: 600; }
+.required-hint { margin: 0 0 1rem 0; font-size: .95rem; color: #374151; }
+
+.reg-form { display: grid; gap: var(--gap); }
+
+.form-row { display: grid; gap: .375rem; }
+
+.form-row label { font-weight: 600; }
+
+input[type="text"],
+input[type="email"],
+select {
+  padding: .625rem .75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .5rem;
+  background: #fff;
+  font: inherit;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.checkbox-row {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+.checkbox-row input[type="checkbox"] {
+  inline-size: 1.1rem;
+  block-size: 1.1rem;
+}
+
+.btn-primary {
+  padding: .75rem 1rem;
+  border: 1px solid #1d4ed8;
+  background: #2563eb;
+  color: white;
+  border-radius: .625rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary:hover { background: #1d4ed8; }
+
+.site-footer {
+  margin-top: 2rem;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+.footer-link { color: #2563eb; text-decoration: none; }
+.footer-link:hover { text-decoration: underline; }
+
+@media (min-width: 50rem) {
+  .form-row {
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+  }
+
+  .checkbox-row {
+    grid-template-columns: none;
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+  }
+}

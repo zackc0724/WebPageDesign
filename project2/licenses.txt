@@ -1,0 +1,22 @@
+# Image licenses for Project 2 - Cats of the Internet
+# All images are located in public/images/
+
+public/images/logo-cat.jpg
+Owner: Alexander London
+Source: https://unsplash.com/photos/brown-tabby-cat-on-white-stairs-mJaD10XeD7w
+License: https://unsplash.com/license
+
+public/images/cat-1.jpg
+Owner: Mikhail Vasilyev
+Source: https://unsplash.com/photos/white-and-gray-cat-IFxjDdqK_0U
+License: https://unsplash.com/license
+
+public/images/cat-2.jpg
+Owner: Loan
+Source: https://unsplash.com/photos/silver-tabby-kitten-on-floor-7AIDE8PrvA0
+License: https://unsplash.com/license
+
+public/images/cat-3.jpg
+Owner: Cédric VT
+Source: https://unsplash.com/photos/silver-tabby-cat-IuJc2qh2TcA
+License: https://unsplash.com/license

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JS Intro — Click Dropdown Menu</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <h1 class="site-title">Zack's Bistro</h1>
+        <nav class="site-nav" aria-label="Main">
+          <button
+            id="menuToggle"
+            class="menu-button"
+            aria-expanded="false"
+            aria-controls="menu-dropdown"
+            type="button"
+          >
+            Menu
+          </button>
+
+          <ul id="menu-dropdown" class="menu-dropdown" hidden>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/careers.html">Careers</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main container">
+      <section class="cards-grid" aria-label="Featured items">
+        <article class="card">
+          <img class="card-image" src="https://placehold.co/600x380" alt="A plated dish with bright seasonal vegetables." />
+          <div class="card-body">
+            <h2 class="card-title">Seasonal Bowl</h2>
+            <p class="card-text">A hearty mix of grains, greens, and roasted veggies—balanced and delicious.</p>
+            <a class="card-link" href="/menu/seasonal-bowl.html">View details</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-image" src="https://placehold.co/600x380" alt="A cozy mug of coffee with steam rising." />
+          <div class="card-body">
+            <h2 class="card-title">Roasted Coffee</h2>
+            <p class="card-text">Small-batch beans roasted weekly for smooth, balanced flavor.</p>
+            <a class="card-link" href="/menu/roasted-coffee.html">View details</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-image" src="https://placehold.co/600x380" alt="A slice of chocolate cake with glossy ganache." />
+          <div class="card-body">
+            <h2 class="card-title">Chocolate Slice</h2>
+            <p class="card-text">Rich cacao layered with silky ganache for a classic finish.</p>
+            <a class="card-link" href="/menu/chocolate-slice.html">View details</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p class="footer-text">© 2025 Zack's Bistro · Crafted with semantic HTML, clean CSS, and vanilla JS</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

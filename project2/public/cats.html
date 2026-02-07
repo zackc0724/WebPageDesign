@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cats of the Internet - Famous Cats</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skiplink" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="logo-wrap">
+        <a href="/" class="logo-link">
+          <img src="./images/logo-cat.jpg" alt="Logo for Cats of the Internet" class="logo-img" />
+        </a>
+        <h1 class="site-title">Cats of the Internet</h1>
+      </div>
+
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./cats.html" class="is-current">Famous Cats</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="main-content">
+      <h2>Famous Cats</h2>
+      <p>Pick a cat to subscribe to. All buttons open the same subscription dialog.</p>
+
+      <section class="cat-grid" aria-label="Famous cats list">
+        <article class="cat-card">
+          <img src="./images/cat-1.jpg" alt="Grumpy-looking orange cat" class="cat-card-img" />
+          <h3 class="cat-card-title">Professor Whiskers</h3>
+          <p class="cat-card-text">
+            A stern cat with a secret soft side. Known for viral videos in tiny hats.
+          </p>
+          <button type="button" class="subscribe-btn" data-cat="Professor Whiskers">Subscribe</button>
+        </article>
+
+        <article class="cat-card">
+          <img src="./images/cat-2.jpg" alt="Elegant black and white cat sitting" class="cat-card-img" />
+          <h3 class="cat-card-title">Lady Meowington</h3>
+          <p class="cat-card-text">
+            Internet’s royalty. Famous for knocking over expensive glassware.
+          </p>
+          <button type="button" class="subscribe-btn" data-cat="Lady Meowington">Subscribe</button>
+        </article>
+
+        <article class="cat-card">
+          <img src="./images/cat-3.jpg" alt="Playful kitten with bright eyes" class="cat-card-img" />
+          <h3 class="cat-card-title">Biscuit</h3>
+          <p class="cat-card-text">
+            Tiny, chaotic, adorable. Sends daily biscuit-production updates.
+          </p>
+          <button type="button" class="subscribe-btn" data-cat="Biscuit">Subscribe</button>
+        </article>
+      </section>
+
+      <dialog class="subscribe-dialog" aria-labelledby="subscribe-title">
+        <form method="post" action="/subscribe" class="subscribe-form" novalidate>
+          <h2 id="subscribe-title">Subscribe to Cat Updates</h2>
+          <p class="required-text">All fields marked * are required.</p>
+
+          <div class="form-field">
+            <label for="email">Email address *</label>
+            <input id="email" name="email" type="text" autocomplete="email" />
+            <p class="field-error" id="email-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="confirm">Confirm email *</label>
+            <input id="confirm" name="confirm" type="text" />
+            <p class="field-error" id="confirm-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="catname">Cat you picked *</label>
+            <input id="catname" name="catname" type="text" />
+            <p class="field-error" id="catname-error"></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="primary-btn">Submit</button>
+            <button type="button" class="secondary-btn js-cancel-dialog">Cancel</button>
+          </div>
+        </form>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-title">More Cat Links</p>
+      <ul class="footer-nav">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./cats.html">Famous Cats</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2025 Cats of the Internet</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

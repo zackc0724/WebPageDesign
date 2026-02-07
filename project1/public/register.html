@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Snow Leopards — Register</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="./styles/base.css" rel="stylesheet">
+  <link href="./styles/layout.css" rel="stylesheet">
+  <link href="./styles/components.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-wrap header-inner">
+      <a class="logo-link" href="./index.html">
+        <img class="logo-img" src="./images/logo.jpg" alt="Stylized snow leopard head logo.">
+        <span class="site-title">Snow Leopards</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <details>
+          <summary>Menu</summary>
+          <ul class="nav-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./register.html">Register</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>External Links</summary>
+          <ul class="nav-list">
+            <li><a href="https://en.wikipedia.org/wiki/Snow_leopard" target="_blank" rel="noopener">Wikipedia</a></li>
+            <li><a href="https://www.worldwildlife.org/species/snow-leopard" target="_blank" rel="noopener">WWF</a></li>
+            <li><a href="https://www.iucnredlist.org/species/22732/50664030" target="_blank" rel="noopener">IUCN</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-wrap">
+    <h1>Snow Leopards — Register</h1>
+
+    <section class="page-section grid-12">
+      <form class="form-wrap" action="/register" method="POST" novalidate>
+        <p class="required-hint"><strong>Required</strong> fields are marked with “(required)”.</p>
+
+        <div class="form-field">
+          <label for="name">Full Name <span aria-hidden="true">(required)</span></label>
+          <input id="name" name="name" type="text" required aria-required="true">
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email <span aria-hidden="true">(required)</span></label>
+          <input id="email" name="email" type="email" required aria-required="true" inputmode="email">
+        </div>
+
+        <fieldset class="form-field">
+          <legend>Interests</legend>
+          <div class="option-row">
+            <input id="opt-news" name="interests" type="checkbox" value="news">
+            <label for="opt-news">Email me conservation news</label>
+          </div>
+          <div class="option-row">
+            <input id="opt-events" name="interests" type="checkbox" value="events">
+            <label for="opt-events">Invite me to local events</label>
+          </div>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="region">Region (choose one)</label>
+          <select id="region" name="region">
+            <option value="">— Select a region —</option>
+            <option value="himalayas">Himalayas</option>
+            <option value="tian-shan">Tian Shan</option>
+            <option value="pamirs">Pamirs</option>
+            <option value="altai">Altai</option>
+          </select>
+        </div>
+
+        <button type="submit">Submit Registration</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-wrap">
+      <p>&copy; 2025 Snow Leopards. INFO 6150 Project 1.</p>
+    </div>
+  </footer>
+</body>
+</html>

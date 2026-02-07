@@ -1,0 +1,46 @@
+:root {
+  --error-color: #b00020;
+  --border: 1px solid #ccc;
+}
+
+body.site {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 1rem;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-error {
+  color: var(--error-color);
+  font-size: 0.9rem;
+  min-height: 1.2em;
+}
+
+.btn {
+  background: black;
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 40rem) {
+  .form {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1rem;
+  }
+  .field-group {
+    grid-column: span 2;
+  }
+}

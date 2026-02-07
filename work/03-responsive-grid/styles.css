@@ -1,0 +1,197 @@
+:root {
+  --container-max: 64rem;
+  --gutter: 1rem;
+  --grid-gap: 1rem;
+
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+
+  --bg: #ffffff;
+  --ink: #111111;
+  --muted: #5a5a5a;
+  --accent: #1e66f5;
+  --accent-ink: #ffffff;
+  --surface: #f4f5f7;
+  --border: #e6e8eb;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 100%;
+}
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  display: block;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--step-0);
+  line-height: 1.5;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+.page-wrap {
+  display: block;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.container-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.col-span-12 { grid-column: span 12; }
+
+@media (min-width: 50rem) {
+  .col-span-md-4 { grid-column: span 4; }
+}
+
+.site-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: var(--grid-gap);
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: var(--gutter);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand__logo { border-radius: 50%; }
+
+.brand__title {
+  margin: 0;
+  font-size: var(--step-3);
+  line-height: 1.1;
+}
+
+.site-nav__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-nav__link {
+  display: block;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.site-nav__link:focus-visible { outline: 0.2rem solid var(--accent); outline-offset: 0.15rem; }
+
+@media (min-width: 50rem) {
+  .site-header { grid-template-columns: auto 1fr; align-items: center; }
+  .site-nav__list { flex-direction: row; justify-content: space-between; }
+}
+
+.site-main { padding-block: 1.5rem 2rem; }
+
+.section-title {
+  max-width: var(--container-max);
+  margin: 0 auto 1rem auto;
+  padding-inline: var(--gutter);
+  font-size: var(--step-2);
+}
+
+.cards { margin-block: 1rem 2rem; }
+
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  background: var(--bg);
+}
+
+.card__media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+}
+
+.card__title { margin: 0; font-size: var(--step-1); }
+
+.card__text { margin: 0 0 0.5rem 0; color: var(--muted); }
+
+.button {
+  display: inline-block;
+  text-align: center;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.card__cta { margin-top: auto; }
+
+@media (min-width: 50rem) {
+  .section-title { font-size: var(--step-3); }
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-block: 1rem 2rem;
+  font-size: var(--step--1);
+  background: var(--surface);
+}
+
+.footer-nav { margin-block: 1rem; }
+
+.footer-link {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.footer-link:focus-visible { outline: 0.2rem solid var(--accent); outline-offset: 0.15rem; }
+
+.copyright {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+  color: var(--muted);
+}
